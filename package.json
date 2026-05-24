@@ -1,0 +1,33 @@
+{
+  "name": "tiz-app",
+  "version": "1.0.0",
+  "description": "Personal OS, science and education platform. Replit-like programming environment",
+  "private": true,
+  "packageManager": "pnpm@8.0.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "lint": "turbo run lint",
+    "type-check": "turbo run type-check",
+    "format": "turbo run format",
+    "clean": "turbo clean && rm -rf node_modules",
+    "db:migrate": "pnpm --filter=@tiz/api db:migrate",
+    "db:push": "pnpm --filter=@tiz/api db:push",
+    "db:seed": "pnpm --filter=@tiz/api db:seed",
+    "db:studio": "pnpm --filter=@tiz/api db:studio"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.16"
+  },
+  "pnpm": {
+    "overrides": {
+      "react": "^18.2.0",
+      "react-dom": "^18.2.0"
+    }
+  }
+}
